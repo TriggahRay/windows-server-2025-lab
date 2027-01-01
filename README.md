@@ -5,18 +5,7 @@ A small Windows Server 2025 network built on Hyper-V for a fictional health camp
 I built the lab through the Windows GUI on 12 November 2025 as university coursework. 
 ## Network
 
-```mermaid
-flowchart TB
-    SW["CampusNet<br/>Hyper-V private switch<br/>192.168.20.0/24"]
-    DC["CUTHealthDC<br/>192.168.20.10<br/>AD DS, DNS, SharedData"]
-    FS["CUTHealthRODC<br/>192.168.20.11<br/>Storage, backup, printer, FSRM"]
-    DH["CUTHealthDHCP<br/>192.168.20.12<br/>DHCP"]
-    OT["Client01, Client02, CUTHealthSC<br/>VMs created"]
-    SW --- DC
-    SW --- FS
-    SW --- DH
-    SW --- OT
-```
+![Network: CUTHealthDC, CUTHealthRODC, CUTHealthDHCP, CUTHealthSC, Client01 and Client02 connect to the CampusNet private switch.](images/topology.svg)
 
 | Item | Value |
 | --- | --- |

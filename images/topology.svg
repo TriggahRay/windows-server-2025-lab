@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 790" width="1280" height="790" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Network: six Hyper-V virtual machines connected to the CampusNet private switch">
+<defs>
+<linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#1f5673"/><stop offset=".5" stop-color="#3b82a6"/><stop offset="1" stop-color="#1f5673"/></linearGradient>
+<g id="arrow"><path d="M0 -3H20V-8L34 0L20 8V3H0Z" fill="#fff"/></g>
+<g id="switch"><path d="M-70 -6L-44 -34H84L58 -6Z" fill="#4b94b8" stroke="#fff" stroke-width="1.5"/><path d="M58 -6L84 -34V4L58 32Z" fill="#1f5673" stroke="#fff" stroke-width="1.5"/><rect x="-70" y="-6" width="128" height="38" fill="url(#b)" stroke="#fff" stroke-width="1.5"/>
+<g transform="translate(7 -20) skewX(-43) scale(1 .6)"><use href="#arrow" transform="translate(4 -9)"/><use href="#arrow" transform="translate(-4 -9) rotate(180)"/><use href="#arrow" transform="translate(4 9)"/><use href="#arrow" transform="translate(-4 9) rotate(180)"/></g>
+<path d="M-60 8H48M-60 20H48" stroke="#d9edf6" stroke-width="7" stroke-dasharray="9 4.5"/></g>
+<g id="server"><path d="M-30 -38L-16 -50H32L18 -38Z" fill="#4b94b8" stroke="#fff" stroke-width="1.5"/><path d="M18 -38L32 -50V34L18 46Z" fill="#1f5673" stroke="#fff" stroke-width="1.5"/><rect x="-30" y="-38" width="48" height="84" fill="url(#b)" stroke="#fff" stroke-width="1.5"/><path d="M-23 -27H11M-23 -16H11" stroke="#d9edf6" stroke-width="6"/><path d="M-23 20H11M-23 27H11M-23 34H11" stroke="#d9edf6" stroke-width="2"/><circle cx="7" cy="2" r="4" fill="#7ee08a"/></g>
+<g id="pc"><rect x="-32" y="-32" width="64" height="44" rx="4" fill="#3b82a6" stroke="#1f5673" stroke-width="2"/><rect x="-26" y="-26" width="52" height="32" fill="#d9edf6"/><path d="M-20 -8L-4 -22H6L-20 0Z" fill="#fff" opacity=".8"/><path d="M-9 12H9L12 20H-12Z" fill="#1f5673"/><path d="M-32 20H32L38 32H-38Z" fill="#3b82a6" stroke="#1f5673" stroke-width="2"/><path d="M-27 24H27M-30 28H30" stroke="#d9edf6" stroke-width="1.5" stroke-dasharray="4 2"/></g>
+</defs>
+<rect width="1280" height="790" rx="10" fill="#fff"/>
+<rect x="40" y="80" width="1200" height="620" fill="#eaf1fa" stroke="#6d93c2" stroke-width="2"/>
+<rect x="60" y="120" width="1160" height="210" rx="8" fill="#e8f3ea" stroke="#5c9a68" stroke-width="2"/>
+<text x="40" y="50" font-size="26" font-weight="600" fill="#1b2a33" text-anchor="start">Windows Server 2025 Lab: CUTHealth</text>
+<text x="60" y="107" font-size="18" font-weight="600" fill="#2f5688" text-anchor="start">Hyper-V host</text>
+<text x="435" y="148" font-size="17" font-weight="600" fill="#2f6b3b" text-anchor="middle">Domain: CUTHealth.ac.za</text>
+<path d="M230 270L640 425" stroke="#2b3a42" stroke-width="3"/>
+<path d="M640 270L640 425" stroke="#2b3a42" stroke-width="3"/>
+<path d="M1050 270L640 425" stroke="#2b3a42" stroke-width="3"/>
+<path d="M230 570L640 425" stroke="#7d8c96" stroke-width="3" stroke-dasharray="9 6"/>
+<path d="M640 570L640 425" stroke="#7d8c96" stroke-width="3" stroke-dasharray="9 6"/>
+<path d="M1050 570L640 425" stroke="#7d8c96" stroke-width="3" stroke-dasharray="9 6"/>
+<use href="#switch" x="640" y="425"/>
+<text x="550" y="423" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="end">CampusNet</text>
+<text x="550" y="443" font-size="14" font-weight="400" fill="#4a5b65" text-anchor="end">Private virtual switch</text>
+<text x="745" y="431" font-size="17" font-weight="600" fill="#1b2a33" text-anchor="start">192.168.20.0/24</text>
+<use href="#server" x="230" y="270"/>
+<text x="230" y="166" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="middle">CUTHealthDC</text>
+<text x="230" y="186" font-size="15" font-weight="600" fill="#1b2a33" text-anchor="middle">192.168.20.10</text>
+<text x="230" y="205" font-size="14" font-weight="400" fill="#4a5b65" text-anchor="middle">AD DS, DNS, SharedData</text>
+<use href="#server" x="640" y="270"/>
+<text x="640" y="166" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="middle">CUTHealthRODC</text>
+<text x="640" y="186" font-size="15" font-weight="600" fill="#1b2a33" text-anchor="middle">192.168.20.11</text>
+<text x="640" y="205" font-size="14" font-weight="400" fill="#4a5b65" text-anchor="middle">Storage, backup, printer, FSRM</text>
+<use href="#server" x="1050" y="270"/>
+<text x="1050" y="166" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="middle">CUTHealthDHCP</text>
+<text x="1050" y="186" font-size="15" font-weight="600" fill="#1b2a33" text-anchor="middle">192.168.20.12</text>
+<text x="1050" y="205" font-size="14" font-weight="400" fill="#4a5b65" text-anchor="middle">DHCP</text>
+<use href="#server" x="230" y="580"/>
+<text x="230" y="655" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="middle">CUTHealthSC</text>
+<use href="#pc" x="640" y="580"/>
+<text x="640" y="655" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="middle">Client01</text>
+<use href="#pc" x="1050" y="580"/>
+<text x="1050" y="655" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="middle">Client02</text>
+<path d="M40 740H90" stroke="#2b3a42" stroke-width="3"/><path d="M260 740H310" stroke="#7d8c96" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="100" y="745" font-size="15" font-weight="400" fill="#1b2a33" text-anchor="start">Configured server</text>
+<text x="320" y="745" font-size="15" font-weight="400" fill="#1b2a33" text-anchor="start">Additional VM</text>
+</svg>
