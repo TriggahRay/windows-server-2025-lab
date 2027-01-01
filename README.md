@@ -38,24 +38,6 @@ flowchart TB
 
 Each write-up links to its full set of screenshots.
 
-## Known issues
-
-Reviewing the screenshots showed several places where the build was wrong or has no evidence of completion.
-
-| Area | What the screenshots show | Correction |
-| --- | --- | --- |
-| DNS | The full name was typed in the host field, giving `portal.cuthealth.ac.za.CUTHealth.ac.za` | Enter only `portal` |
-| Backup | Runs every day at 02:00, though the plan was Sundays only | Use a weekly scheduled task that runs `wbadmin` |
-| NTFS | T. Moyo has no Allow entries, but `Users` is still on the folder, so access can still come from that group | Stop inheritance and remove `Users`, or add a Deny |
-| Group Policy | Settings were saved in a Starter GPO, which is only a template. No linked GPO is shown | Create a GPO and link it |
-| RODC | `CUTHealthRODC` joined the domain, but its promotion to a read-only domain controller is not shown | Install AD DS and promote it |
-| SharedData | The share is on the DC, while the quota and file screen are on a folder of the same name on `CUTHealthRODC` | Apply FSRM on the server that hosts the share |
-| Testing | No client sign-in, DHCP lease or policy result is shown | Test from Client01 |
-
-## Running the scripts
-
-The scripts need Windows Server 2025 evaluation media and a Hyper-V host. Run them in order, in an elevated PowerShell session, on the machine named at the top of each file.
-
 **They have been checked for syntax errors only. They have not been run against a live lab.** Use a disposable environment, because the storage script uses every poolable disk it finds.
 
 Passwords are requested at run time and are not stored in this repository.
