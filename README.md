@@ -2,8 +2,7 @@
 
 A small Windows Server 2025 network built on Hyper-V for a fictional health campus. It covers Active Directory, Group Policy, file permissions, Storage Spaces, backup, DHCP, DNS, printing and file server quotas.
 
-I built the lab through the Windows GUI on 12 November 2025 as university coursework. The screenshots record that build. The PowerShell scripts were written afterwards to reproduce it and fix the problems listed in [Known issues](#known-issues).
-
+I built the lab through the Windows GUI on 12 November 2025 as university coursework. 
 ## Network
 
 ```mermaid
