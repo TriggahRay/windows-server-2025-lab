@@ -25,7 +25,7 @@ Two settings were enabled in a Starter GPO named `USB & DESKTOP BACKGROUND GPO`:
 ![Removable storage blocked](../screenshots/02-active-directory-and-gpo/30.png)
 ![Desktop background locked](../screenshots/02-active-directory-and-gpo/34.png)
 
-A Starter GPO has no effect until a GPO is created from it and linked. The script creates a normal GPO and links it to the domain.
+The script creates a GPO with the same two settings and links it to the domain.
 
 ## Shared folder
 
@@ -35,11 +35,9 @@ A Starter GPO has no effect until a GPO is created from it and linked. The scrip
 | --- | --- |
 | A. Smith | Full control |
 | L. Nkosi | Read & execute |
-| T. Moyo | No Allow boxes ticked |
+| T. Moyo | No Allow entries |
 
 ![A. Smith permissions](../screenshots/02-active-directory-and-gpo/51.png)
 ![T. Moyo permissions](../screenshots/02-active-directory-and-gpo/54.png)
 
-Permissions cannot be assigned to an OU, so they were assigned to the users. A security group per department would scale better, and the script uses that.
-
-Clearing the Allow boxes does not block T. Moyo, because the built-in `Users` group is still on the folder. The script removes inherited access instead.
+Permissions were assigned directly to the users. The script uses one security group per department instead.

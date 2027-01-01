@@ -26,6 +26,6 @@ I built the lab through the Windows GUI on 12 November 2025 as university course
 
 Each write-up links to its full set of screenshots.
 
-**They have been checked for syntax errors only. They have not been run against a live lab.** Use a disposable environment, because the storage script uses every poolable disk it finds.
+**The scripts have been checked for syntax errors only. They have not been run against a live lab.** Use a disposable environment, because the storage script uses every poolable disk it finds.
 
 Passwords are requested at run time and are not stored in this repository.

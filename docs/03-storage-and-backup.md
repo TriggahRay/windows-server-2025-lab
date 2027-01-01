@@ -15,7 +15,7 @@ Three fixed-size virtual disks of 25, 35 and 45 GB were attached and combined in
 | DataVol | E: | 70 GB | Simple | Thin | ReFS |
 | LogsVol | F: | 20 GB | Mirror | Fixed | NTFS |
 
-`DataVol` has no protection against a disk failure. `LogsVol` uses 40 GB of pool space because it is mirrored.
+`LogsVol` uses 40 GB of pool space because it is mirrored.
 
 ![Volumes](../screenshots/03-storage-and-backup/56.png)
 
@@ -27,12 +27,6 @@ Data Deduplication was installed and enabled on `DataVol` with the general purpo
 
 ## Backup
 
-A full server backup was scheduled for 02:00, stored on the `LogsVol` disk.
+A full server backup was scheduled daily at 02:00, stored on the `LogsVol` disk.
 
 ![Backup schedule created](../screenshots/03-storage-and-backup/70.png)
-
-Three limits of this setup:
-
-- The wizard schedules by time of day only, so this backup runs **daily**. A Sunday-only run needs Task Scheduler.
-- Choosing a dedicated backup disk reformats it, so `F:` stops being a normal volume.
-- The backup sits in the same storage pool as `DataVol`. A real deployment needs a copy on separate storage.
